@@ -157,11 +157,7 @@ links:
     width="48%"
     alt="Top Languages"
   />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adityajain-27&theme=tokyonight"
-    width="48%"
-    alt="Most Commit Languages"
-  />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=adityajain-27&layout=compact&theme=tokyonight&hide_border=true" width="48%" 
 </p>
 
 <details>
